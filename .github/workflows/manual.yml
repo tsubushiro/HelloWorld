@@ -8,6 +8,7 @@ on:
         default: 'World'
         type: string
 jobs:
-  runs-on: ubuntu-latest
-  steps:
-    run: echo "${{ github.event.inputs.greeting }}!"
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "${{ github.event.inputs.greeting }}!"
