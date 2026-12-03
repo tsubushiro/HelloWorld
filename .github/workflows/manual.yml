@@ -1,0 +1,14 @@
+name: Manual
+on:
+  workflow_dispatch:
+    inputs:
+      greeting:
+        description: 'A cheerful greeting to say'
+        required: true
+        default: 'World'
+        type: string
+jobs:
+  runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: echo "${{ github.event.inputs.greeting }}!"
