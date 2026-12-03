@@ -10,5 +10,4 @@ on:
 jobs:
   runs-on: ubuntu-latest
   steps:
-    - name: Say Hello
-      run: echo "${{ github.event.inputs.greeting }}!"
+    run: echo "${{ github.event.inputs.greeting }}!"
